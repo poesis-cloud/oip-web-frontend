@@ -1,6 +1,6 @@
 scope: product
-name: OIP Web Application
-repos: [oip-web-frontend]
+name: OIP Application
+repos: [oip-web-frontend, oip-web-backend]
 milestones:
   - version: v0.1.0
     current: true
